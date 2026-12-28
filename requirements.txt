@@ -1,0 +1,29 @@
+# LangChain Core
+langchain
+langchain-core
+langchain-classic
+langchain-community
+grandalf
+pypdf
+
+
+# OpenAI Integration
+langchain-openai
+openai
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+scikit-learn
+
+streamlit
+pydantic
+
+# for your youtube api key
+supadata
